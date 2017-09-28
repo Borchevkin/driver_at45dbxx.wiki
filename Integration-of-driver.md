@@ -158,3 +158,43 @@ To write data directly in the buffers, use the function `AT45DBXX_BufferWrite(&a
 * `data_buffer` - the name of the array whose data will be written to the chip.
 
 * `num_of_bytes` - the number of bytes that will be written to the chip.
+
+### 4.15 AT45DBXX - - implementation of buffer to page program with built-in erase
+
+Data written into either buffer 1 or buffer 2 can be programmed into the main memory page with erase option. To do so, use the function `AT45DBXX_BufferToPageER(&at45dbxx, number, address);`, where:
+
+* `&at45dbxx` - address of an initialized variable of type `at45dbxx_t`.
+
+* `number` - buffer number.
+
+* `address` - page number.
+
+### 4.16 AT45DBXX - - implementation of buffer to page program without built-in erase
+
+Data written into either buffer 1 or buffer 2 can be programmed into the main memory page without erase option. To do so, use the function `AT45DBXX_BufferToPageNER(&at45dbxx, number, address);`, where:
+
+* `&at45dbxx` - address of an initialized variable of type `at45dbxx_t`.
+
+* `number` - buffer number.
+
+* `address` - page number.
+
+### 4.17 AT45DBXX - - implementation of page to buffer transfer
+
+A page of data can be transferred from the main memory to either buffer 1 or buffer 2. To do so, use the function `AT45DBXX_PageToBufferTransfer(&at45dbxx, number, address);`, where:
+
+* `&at45dbxx` - address of an initialized variable of type `at45dbxx_t`.
+
+* `number` - buffer number.
+
+* `address` - page number.
+
+### 4.18 AT45DBXX - - implementation of page to buffer compare
+
+A page of data in main memory can be compared to the data in buffer 1 or buffer 2. To do so, use the function `AT45DBXX_PageToBufferCompare(&at45dbxx, number, address);`, where:
+
+* `&at45dbxx` - address of an initialized variable of type `at45dbxx_t`.
+
+* `number` - buffer number.
+
+* `address` - page number.
